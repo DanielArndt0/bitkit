@@ -1,3 +1,9 @@
+> [!WARNING]
+> **Archived repository**
+>
+> This repository has been archived and is retained for historical reference only. Active development has moved to [ccl-libs/bitkit](https://github.com/ccl-libs/bitkit). Please use the organization repository for current development and updates.
+>
+<!-- mcc-archive-notice -->
 # bitkit
 
 A lightweight, header-only collection of bitwise macros for C and C++.
